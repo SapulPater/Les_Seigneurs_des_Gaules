@@ -13,7 +13,7 @@
 
 ### 📜 Lore & Setting
 
-**Year 2028 & 2042:** Following a catastrophic solar flare that wiped out modern technology, society collapsed into chaos before survivors rebuilt into department-scale micro-nations and regional powers. An atmospheric blend of post-apocalyptic survival and medieval warfare has emerged, where rare firearms are hoarded by elites and armies clash with spears, bows, axes, and mounted knights.
+**Year 2042:** Following a catastrophic solar flare that wiped out modern technology, society collapsed into chaos before survivors rebuilt into department-scale micro-nations and regional powers. An atmospheric blend of post-apocalyptic survival and medieval warfare has emerged, where rare firearms are hoarded by elites and armies clash with spears, bows, axes, and mounted knights.
 
 ### 🗺️ Gameplay & Territorial Control
 
@@ -34,7 +34,7 @@ Take command of one of these reborn nations. **Choose your map, choose your fact
 
 ### 📜 L'histoire
 
-**Années 2028 et 2042 :** Après une violente éruption solaire ayant anéanti la technologie moderne et plongé le monde dans le chaos, les survivants se sont réorganisés en micro-nations départementales puis en puissances régionales. Un univers hybride est né, mêlant débris du XXIe siècle et traditions guerrières médiévales (lances, armures de fortune, chevaliers), les armes à feu étant devenues des reliques rarissimes.
+**Années 2042 :** Après une violente éruption solaire ayant anéanti la technologie moderne et plongé le monde dans le chaos, les survivants se sont réorganisés en micro-nations départementales puis en puissances régionales. Un univers hybride est né, mêlant débris du XXIe siècle et traditions guerrières médiévales (lances, armures de fortune, chevaliers), les armes à feu étant devenues des reliques rarissimes.
 
 ### 🗺️ Mécaniques de jeu et territoires
 
