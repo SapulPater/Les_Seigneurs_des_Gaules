@@ -1,0 +1,69 @@
+Dans mon code de jeu index.html, je voudrais changer le bouton "Trahir" qui sert a passer du statu d'allier a ennemie, par "Justifier la guerre". Quand on cliquera sur ce bouton, apparaitra une fenetre avec plusieurs propositions selectionnable (on ne peut en selectionner qu'une par justification) avec un bouton pour confirmer qui sera nommer "Déclencher les hostilités". Chaque proposition aura sa reponse de l'ex-allier.
+Les diferentes propositions sont les suivantes (avec leur reponse respectives de l'ex allier, juste apres le ">"):
+- "Nos espions confirment que votre peuple souffre. Nous venons libérer vos provinces de votre incompétence, que vous le vouliez ou non." > « Notre peuple est fidèle et discipliné. Vos "libérateurs" ne trouveront ici que des lames et des larmes. »
+- "Vos terres actuelles nous reviennent de droit divin et historique." > « Le monde d'avant est mort, et vos cartes ne valent pas le sang qui va couler pour ces terres. »
+- "La France a besoin d'un seul maître, et votre existence est un obstacle à notre destin national." > « La France sera unifiée, c'est certain, mais elle le sera sous notre bannière, pas la vôtre ! »
+- "Des pillards basés sur vos terres ont saccagé nos avant-postes vitaux. Puisque vous êtes incapables de tenir vos frontières, nous allons annexer vos territoires pour restaurer l'ordre." > « Ce prétexte est grossier. Vous cherchez simplement une excuse pour voler nos terres. Vous allez le regretter. »
+- "Vos Unités d'élite ont été entendues en train de faire usage de leurs armes à feu près de notre frontière commune. C'est une violation flagrante du traité de non-agression qui interdisait leur déploiement dans cette zone. Puisque vous préparez manifestement une trahison, nous prenons les devants : l'état de guerre est déclaré." > « C’est un mensonge éhonté pour masquer votre propre trahison ! Nos unités n'ont pas bougé. Puisque vous voulez la guerre, vous l'aurez ! »
+- "Vos diplomates s'obstinent à appeler "pain au chocolat" la Sainte Chocolatine ! Face à une telle hérésie linguistique, le dialogue est rompu." > « Mourir pour un mot ? Soit ! Nous graverons notre appellation sur vos tombes ! »
+- "Profaner notre cassoulet traditionnel avec de la mayonnaise industrielle d'avant-guerre lors du sommet de paix est un crime de lèse-majesté." > « Votre cuisine locale est surfaite et vos diplomates n'ont aucun goût. C'est un excellent motif pour vous raser. »
+- "Votre chef de faction porte une coupe mulet rétrograde qui offense la vue de nos généraux." > « Notre chef (mettre le nom de la faction concernee) est une icône de la nouvelle Gaulle ! Votre jalousie vous perdra sur le champ de bataille. »
+- "Il pleut depuis trois jours chez nous. On a décidé que c'était entièrement de votre faute." > « S'il pleut chez vous, c'est parce que même le ciel pleure votre bêtise. Préparez-vous à l'orage, le vrai ! »
+- "Il est de notre devoir de ramener la loi et l'ordre dans vos provinces mal administrées." > « La France sera peut-être unifiée un jour, mais elle le sera sous notre bannière, pas sous celle d'un tyran opportuniste ! »
+- "Il est de notre devoir de ramener la loi et l'ordre dans vos provinces mal administrées." > « La France sera peut-être unifiée un jour, mais elle le sera sous notre bannière, pas sous celle d'un tyran opportuniste ! »
+
+Une fois la reponse recue, la fenetre "Justifier le guerre" se ferme.
+
+
+
+
+
+----------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------
+
+
+
+
+
+Style Sérieux & GéopolitiqueL'incompétence du voisin : 
+"Nos espions confirment que votre peuple souffre. Nous venons libérer vos provinces de votre incompétence, que vous le vouliez ou non."
+
+« Notre peuple est fidèle et discipliné. Vos "libérateurs" ne trouveront ici que des lames et des larmes. »
+
+
+La légitimité historique : 
+"Vos terres actuelles nous reviennent de droit divin et historique."
+
+« Le monde d'avant est mort, et vos cartes ne valent pas le sang qui va couler pour ces terres. »
+
+
+Le devoir d'unification : 
+"La France a besoin d'un seul maître, et votre existence est un obstacle à notre destin national." > « La France sera unifiée, c'est certain, mais elle le sera sous notre bannière, pas la vôtre ! »
+
+
+Le devoir de civilisation : "Il est de notre devoir de ramener la loi et l'ordre dans vos provinces mal administrées." > « La France sera peut-être unifiée un jour, mais elle le sera sous notre bannière, pas sous celle d'un tyran opportuniste ! »
+
+La divergence idéologique : "Il est de notre devoir de ramener la loi et l'ordre dans vos provinces mal administrées." > « La France sera peut-être unifiée un jour, mais elle le sera sous notre bannière, pas sous celle d'un tyran opportuniste ! »
+
+
+L'incursion des pillards : "Des pillards basés sur vos terres ont saccagé nos avant-postes vitaux. Puisque vous êtes incapables de tenir vos frontières, nous allons annexer vos territoires pour restaurer l'ordre." > « Ce prétexte est grossier. Vous cherchez simplement une excuse pour voler nos terres. Vous allez le regretter. »
+
+
+Style Tactique & Paranoïaque
+
+Le coup monté (Unités d'élite) : "Vos Unités d'élite ont été entendues en train de faire usage de leurs armes à feu près de notre frontière commune. C'est une violation flagrante du traité de non-agression qui interdisait leur déploiement dans cette zone. Puisque vous préparez manifestement une trahison, nous prenons les devants : l'état de guerre est déclaré." > « C’est un mensonge éhonté pour masquer votre propre trahison ! Nos unités n'ont pas bougé. Puisque vous voulez la guerre, vous l'aurez ! »
+
+
+Style Loufoque & Post-Apocalyptique
+
+L'hérésie de la viennoiserie : "Vos diplomates s'obstinent à appeler "pain au chocolat" la Sainte Chocolatine ! Face à une telle hérésie linguistique, le dialogue est rompu." > « Mourir pour un mot ? Soit ! Nous graverons notre appellation sur vos tombes ! »
+
+
+L'incident du cassoulet : "Profaner notre cassoulet traditionnel avec de la mayonnaise industrielle d'avant-guerre lors du sommet de paix est un crime de lèse-majesté." > « Votre cuisine locale est surfaite et vos diplomates n'ont aucun goût. C'est un excellent motif pour vous raser. »
+
+
+Le délit capillaire : "Votre chef de faction porte une coupe mulet rétrograde qui offense la vue de nos généraux." > « Notre chef (mettre le nom de la faction concernee) est une icône de la nouvelle Gaulle ! Votre jalousie vous perdra sur le champ de bataille. »
+
+
+La faute de la météo : "Il pleut depuis trois jours chez nous. On a décidé que c'était entièrement de votre faute." > « S'il pleut chez vous, c'est parce que même le ciel pleure votre bêtise. Préparez-vous à l'orage, le vrai ! »
+
