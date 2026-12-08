@@ -1,5 +1,7 @@
 [![Play Online](https://shields.io⚔️_Play_Online-Launch_Game-2ea44f?style=for-the-badge)](https://sapulpater.github.io/Les_Seigneurs_des_Gaules/)
 # ⚔️ Les Seigneurs des Gaules (Lords of Gaul)
+🔊 **Audio Tip:** When the game loads, click on the opening image to enable and hear the intro scene audio!
+🔊 **Astuce audio :** Au chargement du jeu, cliquez sur l'image d'ouverture pour activer et entendre le son de la scène d'introduction !
 
 🇫🇷 *Vous parlez français ? [Cliquez ici pour lire la présentation en français en bas de page](#-version-française).*
 
